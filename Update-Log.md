@@ -1,5 +1,3 @@
-# Update Log
-
 ## Beta Versions
 
 ### v0.2.1
