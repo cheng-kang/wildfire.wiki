@@ -1,1 +1,1 @@
-Wildfire - A drop-in replacement for other comment systems.
+Wildfire - Provided by Lahk.
