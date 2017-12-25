@@ -1,5 +1,13 @@
 ## Beta Versions
 
+### v0.2.3
+
+*Date: 2017-12-25*
+
+**Changes**
+
+- Fixed styling issue: the underline of <a> tag with comment body was affected by the last release, this release fixed the issue.
+
 ### v0.2.2
 
 *Date: 2017-12-25*
