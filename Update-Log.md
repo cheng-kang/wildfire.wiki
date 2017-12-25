@@ -1,5 +1,14 @@
 ## Beta Versions
 
+### v0.2.2
+
+*Date: 2017-12-25*
+
+**Changes**
+
+- Fixed bug: `href` of <a> tags not being rendered
+- Fixed styling issue: <a> tag styling collision with user websites.
+
 ### v0.2.1
 
 *Date: 2017-12-24*
