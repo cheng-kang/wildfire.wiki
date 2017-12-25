@@ -1,0 +1,7 @@
+- [首页 Home](https://github.com/cheng-kang/wildfire/wiki)
+- Guides
+  - [如何将 Wildfire 野火评论系统添加到你的网站？](https://github.com/cheng-kang/wildfire/wiki/%E5%A6%82%E4%BD%95%E5%B0%86-Wildfire-%E9%87%8E%E7%81%AB%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%E6%B7%BB%E5%8A%A0%E5%88%B0%E4%BD%A0%E7%9A%84%E7%BD%91%E7%AB%99%EF%BC%9F)
+  - [How to add Wildfire to your website?](https://github.com/cheng-kang/wildfire/wiki/How-to-add-Wildfire-to-your-website%3F)
+- Showcase
+  - [我们正在使用 Wildfire 野火评论系统！](https://github.com/cheng-kang/wildfire/wiki/%E6%88%91%E4%BB%AC%E6%AD%A3%E5%9C%A8%E4%BD%BF%E7%94%A8-Wildfire-%E9%87%8E%E7%81%AB%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%EF%BC%81)
+  - [We are using Wildfire!](https://github.com/cheng-kang/wildfire/wiki/We-are-using-Wildfire!)
