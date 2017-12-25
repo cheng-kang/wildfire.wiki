@@ -6,7 +6,7 @@
 
 **Changes**
 
-- Fixed styling issue: the underline of <a> tag with comment body was affected by the last release, this release fixed the issue.
+- Fixed styling issue: the underline of `<a>` tag with comment body was affected by the last release, this release fixed the issue.
 
 ### v0.2.2
 
@@ -14,8 +14,8 @@
 
 **Changes**
 
-- Fixed bug: `href` of <a> tags not being rendered
-- Fixed styling issue: <a> tag styling collision with user websites.
+- Fixed bug: `href` of `<a>` tags not being rendered
+- Fixed styling issue: `<a>` tag styling collision with user websites.
 
 ### v0.2.1
 
