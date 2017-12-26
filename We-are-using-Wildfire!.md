@@ -5,5 +5,8 @@
 
 - [Mr. Liao](http://mrliao.cn/) `tech blog`
 
+- [Arron.y's blog](https://blog.helloarron.com) `tech blog`
+    > My personal website.
+
 - [Sapientia et Virtus](http://fjkfwz.github.io/) `tech blog`
     > My personal website.
