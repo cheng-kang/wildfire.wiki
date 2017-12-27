@@ -10,3 +10,6 @@
 
 - [Sapientia et Virtus](http://fjkfwz.github.io/) `tech blog`
     > My personal website.
+
+- [lniwn的博客](https://blog.oaoa.me) `tech blog`
+    > Hexo.Next + Wildfire.wilddog
