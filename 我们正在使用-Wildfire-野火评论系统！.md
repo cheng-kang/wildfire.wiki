@@ -12,4 +12,5 @@
     > 个人小站。
 
 - [lniwn的博客](https://blog.oaoa.me) `技术博客`
-    > Hexo.Next + Wildfire.wilddog
+
+- [C.V.大法师](https://besttao.github.io/) `技术博客`
