@@ -14,3 +14,5 @@
 - [lniwn的博客](https://blog.oaoa.me) `技术博客`
 
 - [C.V.大法师](https://besttao.github.io/) `技术博客`
+
+- [雪轩](https://www.exuan.org/) `个人博客`
