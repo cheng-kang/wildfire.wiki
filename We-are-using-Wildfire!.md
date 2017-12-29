@@ -1,6 +1,6 @@
 ## Personal Website
 
-- [CHENG KANG - A man who loves the world.](http://chengkang.me/) `tech blog`
+- [CHENG KANG - A man who loves the world.](http://chengkang.me/) `tech blog` `iOS` `Web Front End`
     > Learning programming, Web & iOS。
 
 - [Mr. Liao](http://mrliao.cn/) `tech blog`
