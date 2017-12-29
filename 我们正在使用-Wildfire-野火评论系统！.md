@@ -1,6 +1,6 @@
 ## 个人网站
 
-- [CHENG KANG - A man who loves the world.](http://chengkang.me/) `技术博客`
+- [CHENG KANG - A man who loves the world.](http://chengkang.me/) `技术博客` `iOS` `Web 前端`
     > 程序员小学生，Web & iOS。
 
 - [Mr. Liao](http://mrliao.cn/) `技术博客`
