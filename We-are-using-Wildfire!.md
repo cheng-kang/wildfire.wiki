@@ -13,4 +13,6 @@
 
 - [C.V.大法师](https://besttao.github.io/) `tech blog`
 
-- [雪轩](https://www.exuan.org/) `个人博客`
+- [雪轩](https://www.exuan.org/) `personal`
+
+- [胃在烧的博客](https://shaochangxing.github.io/) `personal` `Java`
