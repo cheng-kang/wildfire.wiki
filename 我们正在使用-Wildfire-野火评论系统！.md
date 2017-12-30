@@ -16,3 +16,5 @@
 - [C.V.大法师](https://besttao.github.io/) `技术博客`
 
 - [雪轩](https://www.exuan.org/) `个人博客`
+
+- [胃在烧的博客](https://shaochangxing.github.io/) `个人博客` `Java`
