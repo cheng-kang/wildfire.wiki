@@ -16,3 +16,6 @@
 - [雪轩](https://www.exuan.org/) `personal`
 
 - [胃在烧的博客](https://shaochangxing.github.io/) `personal` `Java`
+
+- [梦魇小栈](https://blog.ihoey.com) `Front-end` `tech`
+    > 心，若没有栖息的地方，到哪里都是流浪......
