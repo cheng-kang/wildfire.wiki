@@ -54,6 +54,9 @@
 
 ![](https://cdn.rawgit.com/cheng-kang/wildfire/a7700fb2/resources/screenshots/add-wildfire-to-hexo2.png)
 
+#### 2-3. 完成部署
+保存执行修改的文件，然后执行`hexo g && hexo d` 完成部署
+
 ---
 
 ### 3. jade(pug)模板：以[maupassant](https://github.com/tufu9441/maupassant-hexo)为例
