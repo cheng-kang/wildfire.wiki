@@ -19,3 +19,5 @@
 
 - [梦魇小栈](https://blog.ihoey.com) `Front-end` `tech`
     > 心，若没有栖息的地方，到哪里都是流浪......
+
+- [飞跃小页](https://leapfly.top) `personal`
