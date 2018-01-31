@@ -24,3 +24,6 @@
 
 - [飞跃小页](https://leapfly.top) `个人分享博客`
 
+- [生命在于折腾](http://julysxy.xyz/) `Web 开发` `生活`
+    > 个人博客，知识积累
+
