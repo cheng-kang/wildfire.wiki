@@ -21,3 +21,6 @@
     > 心，若没有栖息的地方，到哪里都是流浪......
 
 - [飞跃小页](https://leapfly.top) `personal`
+
+- [生命在于折腾](http://julysxy.xyz/) `Web Dev` `life`
+    > 个人博客，知识积累
