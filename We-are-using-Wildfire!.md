@@ -24,3 +24,6 @@
 
 - [生命在于折腾](http://julysxy.xyz/) `Web Dev` `life`
     > 个人博客，知识积累
+
+- [江湖夜雨十年灯](https://x851285009.github.io/) `Web Dev` `life`
+    > 个人博客，知识积累，生活随想
