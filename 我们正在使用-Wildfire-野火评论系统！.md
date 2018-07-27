@@ -1,3 +1,9 @@
+## 项目
+
+- [Suka Theme (hexo-theme-suka)](https://theme.suka.moe) `Hexo 主题`
+
+    > 「Suka」是一款现代、强大、简洁的 Hexo 主题；主题已经完成了对 WildFire 评论系统的适配。
+
 ## 个人网站
 
 - [CHENG KANG - A man who loves the world.](http://chengkang.me/) `技术博客` `iOS` `Web 前端`
